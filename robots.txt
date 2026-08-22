@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://YOUR-DOMAIN.tech/sitemap.xml
+Sitemap: https://dhruvmittal.me/sitemap.xml
